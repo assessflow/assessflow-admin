@@ -7,6 +7,6 @@ import type { PropsWithChildren } from "react";
  */
 export function PageWrapper({ children }: PropsWithChildren) {
   return (
-    <div className="mx-auto w-full max-w-[2048px] p-4 sm:p-6 lg:p-8 flex-1">{children}</div>
+    <div className="mx-auto w-full p-4 sm:p-6 lg:p-8 flex-1">{children}</div>
   );
 }

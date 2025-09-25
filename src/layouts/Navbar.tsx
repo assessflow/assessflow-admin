@@ -1,6 +1,6 @@
 import { useState, useMemo, useCallback, useEffect, useRef } from 'react'
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
-import { Bell, CheckCheck, ChevronLeft, Moon, Sun } from 'lucide-react'
+import { Bell, CheckCheck, ChevronLeft, Moon, PanelRightClose, Sun } from 'lucide-react'
 import { useAuthStore } from '@/stores/auth'
 import { useUIStore } from '@/stores/ui'
 
@@ -85,7 +85,7 @@ export function Navbar() {
       <div className="mx-auto flex h-14 w-full items-center justify-between px-4 sm:px-6 lg:px-8 text-foreground">
         <div className="flex items-center gap-2">
           <button aria-label="Toggle sidebar" onClick={toggleSidebar} className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground bg-transparent cursor-pointer">
-            <span className="i-[hamburger]">☰</span>
+            <PanelRightClose className="h-6 w-6" />
           </button>
           <button aria-label="Go back" onClick={handleBack} className="inline-flex h-9 items-center gap-1 rounded-md px-2 text-sm border border-border text-foreground bg-transparent cursor-pointer">
             <ChevronLeft className="h-4 w-4" />

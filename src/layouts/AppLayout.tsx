@@ -9,7 +9,7 @@ export function AppLayout() {
     <SidebarProvider>
       <div className="flex w-full min-h-screen bg-background text-foreground">
         <Sidebar />
-        <div className="flex min-h-screen flex-1 flex-col">
+        <div className="flex min-h-screen flex-1 flex-col border-l border-border">
           <Navbar />
           <PageWrapper>
             <Outlet />
